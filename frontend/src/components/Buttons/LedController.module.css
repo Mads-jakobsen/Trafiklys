@@ -1,0 +1,37 @@
+*{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {text-align: center; }
+
+ .red {
+  background-color:red;
+  color: white;
+}
+
+.yellow{
+  background-color: rgb(223, 223, 3);
+  color: white;
+}
+
+.green{
+  background-color: green;
+  color: white;
+} 
+
+.off{
+  background-color: #e2e2e2;
+}
+
+.container button {
+  border:2px solid black;
+  margin:10px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px;
+  
+
+}
+
+
+
